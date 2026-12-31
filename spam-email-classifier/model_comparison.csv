@@ -1,0 +1,4 @@
+model,mean_test_score
+LinearSVM,0.9907612112636429
+LogisticRegression,0.9897770279405608
+MultinomialNB,0.9878733686794466
