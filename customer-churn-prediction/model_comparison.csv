@@ -1,0 +1,4 @@
+model,mean_test_score
+HistGradientBoostingClassifier,0.8484942027832837
+RandomForestClassifier,0.8482411438658881
+LogisticRegression,0.8461493575789445
